@@ -1,66 +1,37 @@
-# Legal Document Maker Bangladesh — Easy CV BD | আইনি ডকুমেন্ট মেকার বাংলাদেশ
+# Legal Document Maker Bangladesh — আইনি ডকুমেন্ট মেকার
 
-**Legal document maker and formats for Bangladesh.** Prepare affidavit, agreement and other legal document formats with Easy CV BD legal tools, then download/print for notarization or office use. Public demo and guide only; no source code, no copied site code. This is a format guide, not legal advice.
+হলফনামা, চুক্তিপত্র, দেনমোহর, তালাক নোটিশ কিংবা পাওয়ার অব অ্যাটর্নি — বাংলাদেশে প্রচলিত **আইনি ডকুমেন্টের ফরম্যাট** এখন Easy CV BD-এর legal tools-এ এক জায়গায়। প্রয়োজনীয় তথ্য পূরণ করে print-ready ডকুমেন্ট তৈরি করুন, তারপর স্ট্যাম্প ও নোটারির কাজ সম্পন্ন করুন।
 
-**বাংলাদেশের জন্য আইনি ডকুমেন্ট মেকার ও ফরম্যাট।** Easy CV BD লিগ্যাল টুল দিয়ে হলফনামা, চুক্তিপত্র ও অন্যান্য আইনি ডকুমেন্ট ফরম্যাট প্রস্তুত করুন, তারপর নোটারি বা অফিসের কাজের জন্য ডাউনলোড/প্রিন্ট করুন। শুধু পাবলিক ডেমো ও গাইড; কোনো সোর্স কোড বা কপি করা কোড নেই। এটি ফরম্যাট গাইড, আইনি পরামর্শ নয়।
+👉 **[আইনি ডকুমেন্ট তৈরি শুরু করুন](https://easycvbd.com/legal/index.php)**
 
-## Live tool / লাইভ টুল
+## যেসব ডকুমেন্ট পাওয়া যায়
 
-👉 **Use it now / এখনই ব্যবহার করুন: https://easycvbd.com/legal/index.php**
+- **হলফনামা (Affidavit)** — নাম সংশোধন, বয়স, ঠিকানা ও অন্যান্য ঘোষণার জন্য
+- **চুক্তিপত্র (Agreement)** — বাসা ভাড়া, দোকান ভাড়া, ব্যবসায়িক ও অংশীদারি চুক্তি
+- **পারিবারিক ডকুমেন্ট** — দেনমোহর, তালাক নোটিশ, খুলা তালাক ও ওয়ারিশ সনদ
+- **আর্থিক ডকুমেন্ট** — প্রমিসরি নোট, ঋণ চুক্তি, মানি রিসিট ও অঙ্গীকারনামা
+- **ক্ষমতা ও হস্তান্তর** — পাওয়ার অব অ্যাটর্নি, বায়না চুক্তি ও গাড়ি বিক্রয় চুক্তি
+- **অন্যান্য** — চারিত্রিক সনদ, প্রত্যয়নপত্র ও দলিলের খসড়া
 
-Main website / মূল ওয়েবসাইট: https://easycvbd.com/
+## কীভাবে তৈরি করবেন
 
-## Features (English)
+1. Legal tools পেজ থেকে প্রয়োজনীয় ডকুমেন্ট বেছে নিন।
+2. নাম, ঠিকানা, তারিখ ও সংশ্লিষ্ট বিবরণ সতর্কভাবে পূরণ করুন।
+3. Preview যাচাই করে download/print করুন।
+4. প্রয়োজন অনুযায়ী স্ট্যাম্প পেপারে ছাপিয়ে নোটারি সম্পন্ন করুন।
 
-- Legal document formats used in Bangladesh
-- Affidavit (হলফনামা) and agreement (চুক্তিপত্র) style documents
-- Fill-in format guidance for common needs
-- Download/print-ready output
-- Bangla and English document support
-- Works on mobile and computer
+## ব্যবহারের আগে জেনে নিন
 
-## ফিচারসমূহ (বাংলা)
+ডকুমেন্টে নামের বানান, জাতীয় পরিচয়পত্র নম্বর, ঠিকানা ও তারিখ জাতীয় তথ্য হুবহু মিলিয়ে দেখুন — একটি ভুল তথ্যই পুরো ডকুমেন্টকে দুর্বল করে দিতে পারে। জটিল বা বিতর্কিত বিষয়ে ফরম্যাট ব্যবহারের আগে আইনজীবী বা নোটারি পাবলিকের পরামর্শ নেওয়া বুদ্ধিমানের কাজ।
 
-- বাংলাদেশে ব্যবহৃত আইনি ডকুমেন্ট ফরম্যাট
-- হলফনামা ও চুক্তিপত্র ধরনের ডকুমেন্ট
-- সাধারণ প্রয়োজনের জন্য পূরণযোগ্য ফরম্যাট গাইডলাইন
-- ডাউনলোড/প্রিন্ট-রেডি আউটপুট
-- বাংলা ও ইংরেজি ডকুমেন্ট সাপোর্ট
-- মোবাইল ও কম্পিউটারে চলে
+## সাধারণ প্রশ্ন
 
-## How to use / কীভাবে ব্যবহার করবেন
+**এগুলো কি আইনি পরামর্শের বিকল্প?**
+না, এখানে প্রচলিত ফরম্যাট ও খসড়া তৈরির সুবিধা দেওয়া হয়; নির্দিষ্ট মামলা বা বিরোধের ক্ষেত্রে আইনজীবীর পরামর্শ নিন।
 
-1. Open the live legal tools page. / লাইভ লিগ্যাল টুল পেজ খুলুন।
-2. Choose the document type you need. / প্রয়োজনীয় ডকুমেন্টের ধরন বেছে নিন।
-3. Fill in names, dates and details carefully. / নাম, তারিখ ও বিবরণ সতর্কভাবে পূরণ করুন।
-4. Download/print and complete notarization if required. / ডাউনলোড/প্রিন্ট করে প্রয়োজনে নোটারি সম্পন্ন করুন।
+**নোটারি করা কি বাধ্যতামূলক?**
+ডকুমেন্টের ধরন ও ব্যবহারের ওপর নির্ভর করে — সংশ্লিষ্ট অফিস বা প্রতিষ্ঠানের শর্ত জেনে নিন।
 
-## Screenshot / স্ক্রিনশট
+---
 
-Screenshot placeholder: live tool is on the page above. No screenshot file or source code is included here.
-
-স্ক্রিনশট প্লেসহোল্ডার: লাইভ টুল উপরের পেজে আছে। এখানে কোনো স্ক্রিনশট ফাইল বা সোর্স কোড নেই।
-
-## Keywords / কিওয়ার্ড
-
-legal document maker bangladesh, affidavit format bd, agreement format bangladesh, legal document format, আইনি ডকুমেন্ট মেকার, হলফনামা ফরম্যাট, চুক্তিপত্র ফরম্যাট, এফিডেভিট বাংলাদেশ, easycvbd, easy cv bd
-
-## FAQ (English)
-
-**Is this legal advice?** No, it provides document formats; consult a lawyer/notary for legal advice.
-
-**What documents are covered?** Common BD legal formats such as affidavit and agreement style documents on the live page.
-
-**Do I need notarization?** Many legal documents need stamp/notarization; check your requirement.
-
-**Source code in this repo?** No, demo/SEO guide only.
-
-## সাধারণ প্রশ্ন (বাংলা)
-
-**এটি কি আইনি পরামর্শ?** না, এটি ডকুমেন্ট ফরম্যাট দেয়; আইনি পরামর্শের জন্য আইনজীবী/নোটারির সাথে কথা বলুন।
-
-**কী কী ডকুমেন্ট আছে?** লাইভ পেজে হলফনামা ও চুক্তিপত্র ধরনের সাধারণ BD আইনি ফরম্যাট।
-
-**নোটারি লাগবে কি?** অনেক আইনি ডকুমেন্টে স্ট্যাম্প/নোটারি লাগে; আপনার প্রয়োজন যাচাই করুন।
-
-**এই রিপোতে সোর্স কোড আছে কি?** না, শুধু ডেমো/SEO গাইড।
+*Easy CV BD — আইনি ডকুমেন্ট, CV ও career tools: [easycvbd.com](https://easycvbd.com/)*
